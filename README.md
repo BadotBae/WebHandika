@@ -1,7 +1,3 @@
-**Production URL:** https://webhandika.vercel.app
-
-**Deployment URL:** https://webhandika-3ehrgb31k-indraagustiawan33-gmailcoms-projects.vercel.app
-
 # 🛒 Handika Helmet Store (Web Toko Handika)
 
 Aplikasi *E-Commerce* modern berbasis web untuk katalogisasi, manajemen stok multi-varian, dan transaksi penjualan helm berstandar SNI/DOT. Dilengkapi dengan panel kontrol administrator, pelacakan pesanan, verifikasi pembayaran, serta rekapitulasi laporan penjualan otomatis.
@@ -72,11 +68,9 @@ Sistem menerapkan **Role-Based Access Control (RBAC)** dengan 2 kelompok peran:
 
 ## 🌐 4. URL Aplikasi
 
-* **URL Publik (Online / Siap Diakses Dosen)**:  
-  👉 **[https://saturn-charm-emerald-ali.trycloudflare.com](https://saturn-charm-emerald-ali.trycloudflare.com)**  
-  *(Akses menggunakan HTTPS resmi Cloudflare, aktif dari laptop pengembang tanpa port forwarding)*.
-* **URL Lokal (Development)**:  
-  👉 `http://webhandika.test` atau `http://localhost:8080`
+**Production URL:** https://webhandika.vercel.app
+
+**Deployment URL:** https://webhandika-3ehrgb31k-indraagustiawan33-gmailcoms-projects.vercel.app
 
 ### 🔑 Kredensial Akun Pengujian (Demo):
 | Peran (Role) | Email | Kata Sandi | Hak Akses |
