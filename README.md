@@ -1,3 +1,6 @@
+- **Production URL:** https://webhandika.vercel.app
+- **Deployment URL:** https://webhandika-3ehrgb31k-indraagustiawan33-gmailcoms-projects.vercel.app
+
 # 🛒 Handika Helmet Store (Web Toko Handika)
 
 Aplikasi *E-Commerce* modern berbasis web untuk katalogisasi, manajemen stok multi-varian, dan transaksi penjualan helm berstandar SNI/DOT. Dilengkapi dengan panel kontrol administrator, pelacakan pesanan, verifikasi pembayaran, serta rekapitulasi laporan penjualan otomatis.
