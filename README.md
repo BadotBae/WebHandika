@@ -80,92 +80,7 @@ Sistem menerapkan **Role-Based Access Control (RBAC)** dengan 2 kelompok peran:
 
 ---
 
-## 🚀 5. Cara Instalasi & Menjalankan Secara Lokal
-
-### Prasyarat Sistem:
-1. **PHP**: Versi 8.2 atau lebih tinggi (ekstensi `intl`, `mbstring`, `mysqlnd`, `json`, `curl` aktif).
-2. **Database**: MySQL 8.0 / MariaDB.
-3. **Web Server**: Apache 2.4 (direkomendasikan menggunakan **Laragon** di Windows).
-4. **Composer**: Versi 2.x.
-
-### Langkah-langkah Instalasi:
-
-1. **Clone atau Letakkan Repositori**:
-   Pindahkan repositori ke dalam direktori root server lokal Anda (misal di Laragon: `d:\laragon\www\WebHandika`).
-
-2. **Setup Database**:
-   * Buka phpMyAdmin, HeidiSQL, atau terminal MySQL.
-   * Buat database baru bernama `toko_handika`:
-     ```sql
-     CREATE DATABASE toko_handika CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
-     ```
-   * Import file database yang telah disediakan di root proyek:
-     ```bash
-     mysql -u root -p toko_handika < toko_handika.sql
-     ```
-
-3. **Konfigurasi Environment Variable**:
-   Salin file `env` menjadi `.env` (atau periksa file `.env` yang sudah ada):
-   ```bash
-   cp env .env
-   ```
-   Sesuaikan parameter database pada `.env` (lihat panduan Bagian 6 di bawah).
-
-4. **Jalankan Aplikasi**:
-   * **Menggunakan Laragon (Direkomendasikan)**:
-     Cukup klik **Start All** pada Laragon, lalu buka peramban ke alamat:  
-     `http://webhandika.test`
-   * **Menggunakan CLI CodeIgniter Spark**:
-     ```bash
-     php spark serve --port 8080
-     ```
-     Buka peramban ke: `http://localhost:8080`
-
-5. **Menjalankan Terowongan Hosting Online (Cloudflare Tunnel)**:
-   Cukup klik dua kali file:
-   📁 `START_HOSTING.bat`  
-   *(Aplikasi akan langsung memiliki URL publik HTTPS yang dapat diakses dari mana saja)*.
-
----
-
-## ⚙️ 6. Konfigurasi Environment Variable (`.env`)
-
-Berikut adalah template konfigurasi `.env` aman (tanpa memuat kredensial rahasia produksi):
-
-```ini
-#--------------------------------------------------------------------
-# ENVIRONMENT
-#--------------------------------------------------------------------
-CI_ENVIRONMENT = development
-
-#--------------------------------------------------------------------
-# APP SETTINGS
-# (Biarkan app.baseURL kosong/terkomentari agar sistem otomatis
-# mendeteksi domain lokal maupun domain Cloudflare Tunnel HTTPS)
-#--------------------------------------------------------------------
-# app.baseURL = 'http://localhost:8080'
-app.forceGlobalSecureRequests = false
-app.sessionDriver = 'CodeIgniter\Session\Handlers\FileHandler'
-app.sessionCookieName = 'ci_session'
-app.sessionExpiration = 7200
-
-#--------------------------------------------------------------------
-# DATABASE CONFIGURATION
-#--------------------------------------------------------------------
-database.default.hostname = localhost
-database.default.database = toko_handika
-database.default.username = root
-database.default.password = 
-database.default.DBDriver = MySQLi
-database.default.DBPrefix = 
-database.default.port     = 3306
-database.default.charset  = utf8mb4
-database.default.DBCollat = utf8mb4_unicode_ci
-```
-
----
-
-## 🤖 7. Ringkasan Penggunaan AI Agent
+## 🤖 5. Ringkasan Penggunaan AI Agent
 
 Dalam proses pengembangan dan penyempurnaan proyek ini, **AI Agent (Antigravity)** digunakan sebagai mitra kolaborasi teknis (*pair programmer*) pada sejumlah tahapan krusial:
 
@@ -182,7 +97,7 @@ Dalam proses pengembangan dan penyempurnaan proyek ini, **AI Agent (Antigravity)
 
 ---
 
-## 🛡️ 8. Hasil Self-Testing Keamanan (Security Verification)
+## 🛡️ 6. Hasil Self-Testing Keamanan (Security Verification)
 
 Pengujian keamanan mandiri (*self-testing*) telah dilakukan pada alur-alur krusial sistem dengan hasil sebagai berikut:
 
