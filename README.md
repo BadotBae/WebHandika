@@ -1,5 +1,5 @@
-- **Production URL:** https://webhandika.vercel.app
-- **Deployment URL:** https://webhandika-3ehrgb31k-indraagustiawan33-gmailcoms-projects.vercel.app
+**Production URL:** https://webhandika.vercel.app
+**Deployment URL:** https://webhandika-3ehrgb31k-indraagustiawan33-gmailcoms-projects.vercel.app
 
 # 🛒 Handika Helmet Store (Web Toko Handika)
 
